@@ -2,16 +2,14 @@
 
 ## Dashboard Preview
 
-### Page 1 - Job Market Overview
 ![Job Market Overview](./dashboard/dashboard_page_1.png)
 
-### Page 2 - ML-Based Job Market Insights
 ![ML Insights](./dashboard/dashboard_page_2.png)
 
-### Page 3 - Skills & Salary Analysis
 ![Skills and Salary](./dashboard/dashboard_page_3.png)
 
-[View Dashboard PDF - First 3 Pages](./dashboard/dashboard_first_3_pages.pdf)
+[View Dashboard PDF](./dashboard/dashboard_first_3_pages.pdf)
+
 
 
 
