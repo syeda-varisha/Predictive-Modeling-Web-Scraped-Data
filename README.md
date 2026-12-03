@@ -72,6 +72,10 @@ Key dashboard features include:
 - Word Cloud
 - Machine Learning-based insights
 
+  ### Dashboard Preview
+
+![India Job Market Dashboard](dashboard_preview.png)
+
 ## Important Notes & Limitations
 - The Adzuna API provides live job listings, so results may vary when the extraction process is executed again.
 - The final cleaned dataset was frozen at 7,245 unique job listings to ensure consistency across all project deliverables.
