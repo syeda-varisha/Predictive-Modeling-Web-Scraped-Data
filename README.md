@@ -1,4 +1,5 @@
 # India Job Market Analysis | Python, SQL, Machine Learning & Power BI
+
 ## Dashboard Preview
 
 ### Page 1 - Job Market Overview
@@ -10,7 +11,8 @@
 ### Page 3 - Skills & Salary Analysis
 ![Skills and Salary](./dashboard_page_3.png)
 
-[View Complete Dashboard PDF](./India_Job_Market_Dashboard_First_3_Pages.pdf)
+[View Dashboard PDF - First 3 Pages](./dashboard_first_3_pages.pdf)
+
 
 
 ## Project Overview
