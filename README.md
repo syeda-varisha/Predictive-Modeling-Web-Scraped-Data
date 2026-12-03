@@ -1,11 +1,12 @@
 # India Job Market Analysis | Python, SQL, Machine Learning & Power BI
 
+### Dashboard Preview
+![India Job Market Dashboard](dashboard_preview.png)
+
 ## Project Overview
 
 This project analyzes the Indian job market using real-world job listing data collected through the Adzuna API.
-
 The objective is to explore job-market trends, understand hiring patterns, identify in-demand skills, analyze salary distributions, and uncover insights related to job roles, locations, companies, experience levels, and job posting recency.
-
 The project follows an end-to-end data analytics workflow, combining Python, SQL, Machine Learning, and Power BI to transform raw job listings into actionable business insights.
 
 ## Project Objectives
@@ -71,10 +72,6 @@ Key dashboard features include:
 - Decomposition Tree
 - Word Cloud
 - Machine Learning-based insights
-
-### Dashboard Preview
-
-![India Job Market Dashboard](dashboard_preview.png)
 
 ## Important Notes & Limitations
 - The Adzuna API provides live job listings, so results may vary when the extraction process is executed again.
