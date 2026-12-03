@@ -72,7 +72,7 @@ Key dashboard features include:
 - Word Cloud
 - Machine Learning-based insights
 
-  ### Dashboard Preview
+### Dashboard Preview
 
 ![India Job Market Dashboard](dashboard_preview.png)
 
