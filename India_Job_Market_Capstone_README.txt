@@ -72,7 +72,6 @@ Key dashboard features include:
 - Word Cloud
 - Machine Learning-based insights
 
-![India Job Market Dashboard](dashboard_preview.png)
 
 ## Important Notes & Limitations
 - The Adzuna API provides live job listings, so results may vary when the extraction process is executed again.
